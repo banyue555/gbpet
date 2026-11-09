@@ -1,5 +1,7 @@
 # gbpet · Grok 桌宠
 
+**简体中文** | [English](README.en.md)
+
 一个基于 **Electron + Vue 3 + TypeScript** 的 Windows 桌面宠物。以黑色圆球和白色眼睛为主角，让它在桌面上跟随你的鼠标、做出小动作，并通过动画反馈 Grok Bot 的工作状态。
 
 桌宠的 SVG 形象和动画引擎基于 **bloub**，使用 Vite 构建。
