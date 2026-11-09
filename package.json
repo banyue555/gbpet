@@ -1,0 +1,22 @@
+{
+  "name": "grok-pet",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Desktop pet built on bloub (SVG recreation of the x.ai bot avatar), linked to Grok Bot.",
+  "license": "MIT",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "build": "vite build",
+    "start": "vite build && electron .",
+    "pet": "electron ."
+  },
+  "dependencies": {
+    "vue": "^3.5.41"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.8",
+    "electron": "^38.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.2.1"
+  }
+}
